@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<svg width="600" height="500"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    
+    <polygon id="octagon"
+      points="50,0 80,20 100,50 80,80 50,100 20,80 0,50 20,20"
+      fill="none" stroke="gray" stroke-width="3"/>
+  </defs>
+
+ 
+  <g transform="translate(150,200) rotate(-20)">
+
+    <g transform="translate(-100,0)">
+      <use href="#octagon"/>
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0 50 50"
+        to="360 50 50"
+        dur="2s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(100,0)">
+      <use href="#octagon"/>
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0 50 50"
+        to="360 50 50"
+        dur="2s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <rect x="-100" y="40" width="200" height="10" fill="red"/>
+    <polygon points="0,50 -20,120 20,120" fill="purple"/>
+
+  </g>
+
+ 
+  <g transform="translate(400,150) rotate(20)">
+
+    <g transform="translate(-100,0)">
+      <use href="#octagon"/>
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0 50 50"
+        to="360 50 50"
+        dur="1.5s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(100,0)">
+      <use href="#octagon"/>
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0 50 50"
+        to="360 50 50"
+        dur="1.5s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <rect x="-100" y="40" width="200" height="10" fill="red"/>
+    <polygon points="0,50 -20,120 20,120" fill="green"/>
+
+  </g>
+
+ 
+  <g transform="translate(300,350) rotate(10)">
+
+    <g transform="translate(-100,0)">
+      <use href="#octagon"/>
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0 50 50"
+        to="360 50 50"
+        dur="3s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <g transform="translate(100,0)">
+      <use href="#octagon"/>
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0 50 50"
+        to="360 50 50"
+        dur="3s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <rect x="-100" y="40" width="200" height="10" fill="red"/>
+    <polygon points="0,50 -20,150 20,150" fill="blue"/>
+
+  </g>
+
+</svg>
